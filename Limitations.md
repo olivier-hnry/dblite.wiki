@@ -47,6 +47,10 @@ In DreamBerd Lite, a variable's type can be changed by reassignment and an array
 
 Functions can edit arrays passed as arguments but cannot access variables from outside their definition. Moreover they always start at their first line, from top to bottom, and `reverse` in a function does not affect the main program.
 
+## Standard library
+
+As of August 2024, the standard library contains only four functions : `print`, `len`, `exp` and `sqrt`.
+
 ## Debugging
 
 Debugging is pretty limited. Indeed, as the interpreter reads the whole file once to transform strings to a higher level of abstraction, line numbers as well as functions and variables names are forgotten. The only information available is the kind of error.
