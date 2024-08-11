@@ -162,7 +162,7 @@ f inverse(a) => {return 1/a!}
 
 The syntax is as below. You can optionnaly use the `return` keyword to return. Calls to any function are allowed within a function definition, but nested functions are ignored.
 
-'''python
+```python
 f?u?n?c?t?i?o?n? function_name(argument1, argument2, ...) {
    ...
    return 0!
