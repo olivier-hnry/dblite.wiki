@@ -47,6 +47,22 @@ In DreamBerd Lite, a variable's type can be changed by reassignment and an array
 
 Functions can edit arrays passed as arguments but cannot access variables from outside their definition. Moreover they always start at their first line, from top to bottom, and `reverse` in a function does not affect the main program.
 
+Functions can be declared anywhere in any order. For example,
+
+```
+unction f(x) => {
+   return g(x)!
+}
+
+g(0)!
+
+ftn g(x) => {
+   return f(x)!
+}
+```
+
+is fine (but it might make your computer a bit hot).
+
 ## Standard library
 
 As of August 2024, the standard library contains only four functions : `print`, `len`, `exp` and `sqrt`.
