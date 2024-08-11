@@ -1,5 +1,3 @@
-# Supported syntaxes
-
 This page lists all available syntaxes in DreamBerd Lite.
 
 ## Exclamation Marks!
