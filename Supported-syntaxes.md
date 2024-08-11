@@ -6,13 +6,13 @@ This page lists all available syntaxes in DreamBerd Lite.
 
 Be bold! End every statement with an exclamation mark!
 
-```ocaml
+```python
 print("Hello world")!
 ```
 
 If you're feeling extra-bold, you can use even more!!!
 
-```ocaml
+```python
 print("Hello world")!!!
 ```
 
@@ -20,7 +20,7 @@ print("Hello world")!!!
 
 The syntax is
 
-```ocaml
+```python
 if (condition) {
    ...
 } elif (condition) {
@@ -43,7 +43,7 @@ A boolean may be `true` or `false`. Because the value `maybe` would increase the
 The operators `or` and `and` are available.
 You might be wondering what DreamBerd uses for the 'not' operator, which is an exclamation mark in most other languages. That's simple - the 'not' operator is a semi-colon instead.
 
-```ocaml
+```python
 if (;false) {
    print("Hello world")!
 }
@@ -53,27 +53,27 @@ if (;false) {
 
 There are four types of declaration. Constant constants can't be changed in any way.
 
-```ocaml
+```python
 const const name = "Luke"!
 ```
 
 Constant variables can be edited, but not re-assigned.
 
-```ocaml
+```python
 const var digits = [0, 1, 2, 3]!
 digits[0] = 5!
 ```
 
 Variable constants can be re-assigned, but not edited.
 
-```ocaml
+```python
 const var digits = [0, 1, 2, 3]!
 digits = [0, 5, 2, 3]!
 ```
 
 Variable variables can be re-assigned and edited.
 
-```ocaml
+```python
 const var digits = [0, 1, 2, 3]!
 digits = [0, 6, 2, 3]!
 digits[0] = 5!
@@ -89,7 +89,7 @@ Other ways to modify a variable are the following:
 
 Both variables and constants can be named with any Unicode character or string.
 
-```ocaml
+```python
 const const letter = 'A'!
 var const 👍 = True!
 var var 1️⃣ = 1!
@@ -97,7 +97,7 @@ var var 1️⃣ = 1!
 
 This includes numbers, and other language constructs.
 
-```ocaml
+```python
 const const 5 = 4!
 print(2 + 2 === 5)! //true
 ```
@@ -110,7 +110,7 @@ The element indexed `i` of array `a` can be accessed using `a[i]` and modified u
 
 Some languages start arrays at `0`, which can be unintuitive for beginners. Some languages start arrays at `1`, which isn't representative of how the code actually works. DreamBerd does the best of both worlds: Arrays start at `-1`.
 
-```ocaml
+```python
 const const scores = [3, 2, 5]!
 print(scores[-1])!
 print(scores[0])!
@@ -127,7 +127,7 @@ Loops are a complicated relic of archaic programming languages. In DreamBerd, th
 
 When it comes to indentation, DreamBerd strikes a happy medium that can be enjoyed by everyone: All indents must be 3 spaces long.
 
-```ocaml
+```python
 function main() => {
    print("DreamBerd is the future")!
 }
@@ -135,7 +135,7 @@ function main() => {
 
 -3 spaces is also allowed.
 
-```ocaml
+```python
    function main() => {
 print("DreamBerd is the future")!
    }
@@ -152,7 +152,7 @@ You can use `=` to do a loose check and `==` to do a more precise check. `==` ch
 
 To declare a function, you can use any letters from the word `function` (as long as they're in order):
 
-```ocaml
+```python
 function add(a, b) => {return a + b!}
 func multiply(a, b) => {return a * b!}
 fun subtract(a, b) => {return a - b!}
@@ -162,7 +162,7 @@ f inverse(a) => {return 1/a!}
 
 The syntax is as below. You can optionnaly use the `return` keyword to return. Calls to any function are allowed within a function definition, but nested functions are ignored.
 
-'''ocaml
+'''python
 f?u?n?c?t?i?o?n? function_name(argument1, argument2, ...) {
    ...
    return 0!
@@ -181,7 +181,7 @@ this is part of the OCaml specification, and therefore — out of our control.
 
 To keep string declarations as light as possible, only single quotes are allowed
 
-```ocaml
+```python
 const const name = 'Luke'!
 
 ## Previous
@@ -189,7 +189,7 @@ const const name = 'Luke'!
 The `previous` keyword lets you see into the past.<br>
 Use it to get the previous value of a variable.
 
-```ocaml
+```python
 var const score = 5!
 score += 1!
 score += 1!
@@ -206,7 +206,7 @@ There is no way to use files in DreamBerd Lite. This removes the need for multip
 
 You can overload variables. The most recently defined variable gets used.
 
-```ocaml
+```python
 const const name = 'Luke'!
 const const name = 'Lu'!
 ```
@@ -214,7 +214,7 @@ Here, `name` is `'Lu'`.
 
 Variables with more exclamation marks get prioritised.
 
-```java
+```python
 const const name = 'Lu'!!
 const const name = 'Luke'!
 ```
@@ -225,7 +225,7 @@ const const name = 'Luke'!
 
 You can reverse the direction of your code.
 
-```ocaml
+```python
 const const message = 'Hello'!
 print(message)!
 const const message = ' world'!
