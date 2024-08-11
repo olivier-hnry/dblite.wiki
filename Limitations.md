@@ -54,3 +54,7 @@ As of August 2024, the standard library contains only four functions : `print`, 
 ## Debugging
 
 Debugging is pretty limited. Indeed, as the interpreter reads the whole file once to transform strings to a higher level of abstraction, line numbers as well as functions and variables names are forgotten. The only information available is the kind of error.
+
+## Installation
+
+This is not a very organized project. When DreamBerd Lite is installed, it comes with a useless library containing undocumented functions. This can be ignored, or, as a workaround, you can simply grab the main executable from the build directory and put it wherever you want.
