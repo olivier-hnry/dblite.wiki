@@ -1,4 +1,4 @@
-Many features of DreamBerd have not been implemented in order to keep this interpreter blazing fast. However, some non-standard behaviors are listed below.
+Many features of DreamBerd have not been implemented in order to keep this interpreter blazing fast. However, some non-standard behaviors are listed below. Note the choice of the OCaml language. It allows to use no loop in the interpreter, according to the standards of modern programming. Moreover, it may bring happiness to some French CPGE students.
 
 ## Conditional statements
 
