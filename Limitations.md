@@ -40,7 +40,7 @@ Although indents must be in $3 \mathbb Z$, they are not read by the interpreter 
 
 ## String interpolation
 
-Too many `$` are used in string interpolations. Because of the nonprofit nature of this project, string interpolation is unavailable.
+Too many `$` are used in string interpolations. Because of the nonprofit nature of this project, we don't have the funds to provide string interpolation.
 
 ## Types
 
