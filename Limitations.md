@@ -10,14 +10,11 @@ Booleans should be `true`, `false` or `maybe`. However, in order to save half a 
 
 ## Naming
 
-Any string can be used, except strings containing `'`. However, function names from the whole file are prioritized over any other content (except strings). Therefore, the following example outputs `4`.
+Any string can be used, except strings containing characters that break how the code is read (spaces, newlines, `'`, arithmetic and comparison operators). However, function names from the whole file are prioritized over any other content. Therefore, the following example is invalid because the right-hand `3` is a variable that has not yet been declared.
 
 ```
-const const 3 = 4!
-print(3)!
+const const 3 = 3!
 ```
-
-Note that a variable must be declared before it is used _when the code is read from top to bottom_. It should not be because of the `reverse` keyword, but c'est la vie ! You are strongly advised to declare all your variables at the beginning of your program.
 
 ## Next
 
