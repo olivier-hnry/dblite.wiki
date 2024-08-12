@@ -12,8 +12,14 @@ Booleans should be `true`, `false` or `maybe`. However, in order to save half a 
 
 Any string can be used, except strings containing characters that break how the code is read (spaces, newlines, `'`, arithmetic and comparison operators). However, function names from the whole file are prioritized over any other content. Therefore, the following example is invalid because the right-hand `3` is a variable that has not yet been declared.
 
-```
+```python
 const const 3 = 3!
+```
+
+Instead, you should use
+
+```python
+const const 3 = 1+1+1!
 ```
 
 ## Next
@@ -46,7 +52,7 @@ Functions can edit arrays passed as arguments but cannot access variables from o
 
 Functions can be declared anywhere in any order. For example,
 
-```
+```python
 unction f(x) => {
    return g(x)!
 }
