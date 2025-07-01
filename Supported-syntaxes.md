@@ -181,6 +181,7 @@ To keep string declarations as light as possible, only single quotes are allowed
 
 ```python
 const const name = 'Luke'!
+```
 
 ## Previous
 
