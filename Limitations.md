@@ -10,7 +10,7 @@ Booleans should be `true`, `false` or `maybe`. However, in order to save half a 
 
 ## Naming
 
-Any string can be used, except strings containing characters that break how the code is read (spaces, newlines, `'`, arithmetic and comparison operators). However, function names from the whole file are prioritized over any other content. Therefore, the following example is invalid because the right-hand `3` is a variable that has not yet been declared.
+Any string can be used, except strings containing characters that break how the code is read (spaces, newlines, `'`, arithmetic and comparison operators). However, function and variable names from the whole file are prioritized over any other content. Therefore, the following example is invalid because the right-hand `3` is a variable that has not yet been declared.
 
 ```python
 const const 3 = 3!
